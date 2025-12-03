@@ -1,0 +1,699 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\addnewgroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\addnewgroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\addpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\addpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\addusertogrouppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\addusertogrouppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\groupmemberspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\groupmemberspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\interestgrouplist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\interestgrouplist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\rolelist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\rolelist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\selectedrolepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\selectedrolepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\usergroupspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\usergroupspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\interestgrouplist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\interestgrouplist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\groupmemberspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\groupmemberspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\selectedrolepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\selectedrolepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\rolelist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\rolelist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\classes\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:classes\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\dbconnection\\userinterestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:dbconnection\\userinterestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\addusertogrouppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\addusertogrouppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\usergroupspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\usergroupspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\dbconnection\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:dbconnection\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\classes\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:classes\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\addpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\addpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\validationrules\\groupnamevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:validationrules\\groupnamevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\validationrules\\emailvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:validationrules\\emailvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\pages\\addnewgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:pages\\addnewgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\dbconnection\\interestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:dbconnection\\interestgroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\dbconnection\\peopleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:dbconnection\\peopleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\classes\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:classes\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\classes\\people.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:classes\\people.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\dbconnection\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:dbconnection\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\classes\\userprofilecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:classes\\userprofilecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\objects\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:objects\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\dbconnection\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:dbconnection\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\validationrules\\loginvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:validationrules\\loginvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\validationrules\\namevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:validationrules\\namevalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\validationrules\\requiredrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:validationrules\\requiredrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\migrations\\20251125082746_addroletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:migrations\\20251125082746_addroletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\migrations\\20251125075711_addtableuserprofileandrelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:migrations\\20251125075711_addtableuserprofileandrelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|c:\\users\\\u043E\u043B\u0435\u0433\\desktop\\pr13-main\\migrations\\20251203213609_lastmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CE82FF3-E8D6-452E-A9DE-7B5178FAD1FF}|PR12.csproj|solutionrelative:migrations\\20251203213609_lastmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SelectedRolePage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\SelectedRolePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\SelectedRolePage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\SelectedRolePage.xaml",
+              "RelativeToolTip": "Pages\\SelectedRolePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T23:05:20.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoleList.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\RoleList.xaml",
+              "RelativeDocumentMoniker": "Pages\\RoleList.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\RoleList.xaml",
+              "RelativeToolTip": "Pages\\RoleList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T16:49:02.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\ListPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ListPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\ListPage.xaml",
+              "RelativeToolTip": "Pages\\ListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T16:49:02.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InterestGroupList.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\InterestGroupList.xaml",
+              "RelativeDocumentMoniker": "Pages\\InterestGroupList.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\InterestGroupList.xaml",
+              "RelativeToolTip": "Pages\\InterestGroupList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T21:48:48.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddUserToGroupPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddUserToGroupPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddUserToGroupPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddUserToGroupPage.xaml",
+              "RelativeToolTip": "Pages\\AddUserToGroupPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T23:14:31.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddPage.xaml",
+              "RelativeToolTip": "Pages\\AddPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T16:49:02.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddNewGroup.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddNewGroup.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddNewGroup.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddNewGroup.xaml",
+              "RelativeToolTip": "Pages\\AddNewGroup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T22:19:15.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GroupMembersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\GroupMembersPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\GroupMembersPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\GroupMembersPage.xaml",
+              "RelativeToolTip": "Pages\\GroupMembersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T23:11:54.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserGroupsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\UserGroupsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\UserGroupsPage.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\UserGroupsPage.xaml",
+              "RelativeToolTip": "Pages\\UserGroupsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T22:14:22.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InterestGroupList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\InterestGroupList.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\InterestGroupList.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\InterestGroupList.xaml.cs",
+              "RelativeToolTip": "Pages\\InterestGroupList.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAawFUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:49:17.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SelectedRolePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\SelectedRolePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\SelectedRolePage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\SelectedRolePage.xaml.cs",
+              "RelativeToolTip": "Pages\\SelectedRolePage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwDMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:06:04.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GroupMembersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\GroupMembersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\GroupMembersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\GroupMembersPage.xaml.cs",
+              "RelativeToolTip": "Pages\\GroupMembersPage.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwCwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:22:33.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\ListPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\ListPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ListPage.xaml.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAIAzwHAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\Role.cs",
+              "RelativeDocumentMoniker": "Classes\\Role.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\Role.cs",
+              "RelativeToolTip": "Classes\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoleList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\RoleList.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\RoleList.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\RoleList.xaml.cs",
+              "RelativeToolTip": "Pages\\RoleList.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswDkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddUserToGroupPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddUserToGroupPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddUserToGroupPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddUserToGroupPage.xaml.cs",
+              "RelativeToolTip": "Pages\\AddUserToGroupPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:15:31.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserInterestGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\UserInterestGroupService.cs",
+              "RelativeDocumentMoniker": "DbConnection\\UserInterestGroupService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\UserInterestGroupService.cs",
+              "RelativeToolTip": "DbConnection\\UserInterestGroupService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAhwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:29:32.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserInterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\UserInterestGroup.cs",
+              "RelativeDocumentMoniker": "Classes\\UserInterestGroup.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\UserInterestGroup.cs",
+              "RelativeToolTip": "Classes\\UserInterestGroup.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:26:22.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\RoleService.cs",
+              "RelativeDocumentMoniker": "DbConnection\\RoleService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\RoleService.cs",
+              "RelativeToolTip": "DbConnection\\RoleService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserGroupsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\UserGroupsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\UserGroupsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\UserGroupsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\UserGroupsPage.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwDAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:47:52.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmailValidation.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\EmailValidation.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\EmailValidation.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\EmailValidation.cs",
+              "RelativeToolTip": "ValidationRules\\EmailValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddPage.xaml.cs",
+              "RelativeToolTip": "Pages\\AddPage.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwCgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GroupNameValidation.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\GroupNameValidation.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\GroupNameValidation.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\GroupNameValidation.cs",
+              "RelativeToolTip": "ValidationRules\\GroupNameValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:34:02.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddNewGroup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddNewGroup.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\AddNewGroup.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Pages\\AddNewGroup.xaml.cs",
+              "RelativeToolTip": "Pages\\AddNewGroup.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAlwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:20:00.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PeopleService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\PeopleService.cs",
+              "RelativeDocumentMoniker": "DbConnection\\PeopleService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\PeopleService.cs",
+              "RelativeToolTip": "DbConnection\\PeopleService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "InterestGroupService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\InterestGroupService.cs",
+              "RelativeDocumentMoniker": "DbConnection\\InterestGroupService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\InterestGroupService.cs",
+              "RelativeToolTip": "DbConnection\\InterestGroupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:29:20.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "InterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\InterestGroup.cs",
+              "RelativeDocumentMoniker": "Classes\\InterestGroup.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\InterestGroup.cs",
+              "RelativeToolTip": "Classes\\InterestGroup.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwCgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:25:53.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "People.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\People.cs",
+              "RelativeDocumentMoniker": "Classes\\People.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\People.cs",
+              "RelativeToolTip": "Classes\\People.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Objects\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "Objects\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Objects\\ObservableObject.cs",
+              "RelativeToolTip": "Objects\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20251203213609_LastMigration.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\20251203213609_LastMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251203213609_LastMigration.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\20251203213609_LastMigration.cs",
+              "RelativeToolTip": "Migrations\\20251203213609_LastMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:36:09.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserProfilecs.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\UserProfilecs.cs",
+              "RelativeDocumentMoniker": "Classes\\UserProfilecs.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Classes\\UserProfilecs.cs",
+              "RelativeToolTip": "Classes\\UserProfilecs.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DbConnection\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\AppDbContext.cs",
+              "RelativeToolTip": "DbConnection\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T16:49:02.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BaseDBService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\BaseDBService.cs",
+              "RelativeDocumentMoniker": "DbConnection\\BaseDBService.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\DbConnection\\BaseDBService.cs",
+              "RelativeToolTip": "DbConnection\\BaseDBService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RequiredRule.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\RequiredRule.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\RequiredRule.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\RequiredRule.cs",
+              "RelativeToolTip": "ValidationRules\\RequiredRule.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "NameValidation.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\NameValidation.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\NameValidation.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\NameValidation.cs",
+              "RelativeToolTip": "ValidationRules\\NameValidation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginValidation.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\LoginValidation.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\LoginValidation.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\ValidationRules\\LoginValidation.cs",
+              "RelativeToolTip": "ValidationRules\\LoginValidation.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20251125082746_AddRoleTable.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\20251125082746_AddRoleTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251125082746_AddRoleTable.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\20251125082746_AddRoleTable.cs",
+              "RelativeToolTip": "Migrations\\20251125082746_AddRoleTable.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAQwCQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20251125075711_AddTableUserProfileandRelation.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\20251125075711_AddTableUserProfileandRelation.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251125075711_AddTableUserProfileandRelation.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u0435\u0433\\Desktop\\PR13-main\\Migrations\\20251125075711_AddTableUserProfileandRelation.cs",
+              "RelativeToolTip": "Migrations\\20251125075711_AddTableUserProfileandRelation.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwBUAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:49:02.263Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

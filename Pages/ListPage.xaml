@@ -1,0 +1,70 @@
+﻿<Page x:Class="PR12.Pages.ListPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      DataContext="{Binding RelativeSource={RelativeSource Self}}"
+      xmlns:local="clr-namespace:PR12.Pages" xmlns:services="clr-namespace:PR12.DbConnection"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ListPage">
+    <Page.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Padding" Value="5"/>
+        </Style>
+       
+    </Page.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+            <Button Click="go_form" Style="{StaticResource StandardButtonStyle}">Добавить нового пользователя</Button>
+            <Button Click="remove" Style="{StaticResource StandardButtonStyle}" >Удалить</Button>
+            <Button Click="go_role" Style="{StaticResource StandardButtonStyle}" >Список ролей</Button>
+            <Button Click="go_group" Style="{StaticResource StandardButtonStyle}" >Список групп</Button>
+            <Button Click="go_usergroup" Style="{StaticResource StandardButtonStyle}" >Добавить в новую группу</Button>
+            <Button Click="go_usergrouplist" Style="{StaticResource StandardButtonStyle}" >Список групп пользователя</Button>
+        </StackPanel>
+        <ListView Grid.Row="1"
+ ItemsSource="{Binding service.Peoples}"  MouseDoubleClick="Edit" SelectedItem="{Binding people}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <StackPanel>
+                            <TextBlock Text="{Binding Login}"/>
+                            <TextBlock Text="{Binding Name}"/>
+                            <TextBlock Text="{Binding Email}"/>
+                            <TextBlock Text="{Binding Password}"/>
+                            <TextBlock Text="{Binding CreatedAt, StringFormat={}{0:dd.MM.yyyy}}"/>
+                            <TextBlock Text="{Binding Role.RoleName}"/>
+                            <TextBlock Text="{Binding UserProfile.Phonenumber}"/>
+                            <TextBlock Text="{Binding UserProfile.BirthDay}"/>
+                            <TextBlock Text="{Binding UserProfile.Bio}"/>
+                            <Image Source="{Binding UserProfile.AvatarURL}" 
+                               Width="60" 
+                               Height="60"
+                               Stretch="UniformToFill">
+                                <Image.Style>
+                                    <Style TargetType="Image">
+                                        <Setter Property="Source" Value="{Binding UserProfile.AvatarURL}"/>
+                                        <Style.Triggers>
+                                            <DataTrigger Binding="{Binding UserProfile.AvatarURL}" Value="{x:Null}">
+                                                <Setter Property="Source" Value="{x:Null}"/>
+                                            </DataTrigger>
+                                            <DataTrigger Binding="{Binding UserProfile.AvatarURL}" Value="">
+                                                <Setter Property="Source" Value="{x:Null}"/>
+                                            </DataTrigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </Image.Style>
+                            </Image>
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</Page>
