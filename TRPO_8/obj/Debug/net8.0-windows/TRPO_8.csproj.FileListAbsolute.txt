@@ -1,0 +1,327 @@
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\ПК\source\repos\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.sourcelink.json
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\st310-11\Desktop\trpo_8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.sourcelink.json
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\Олег\Desktop\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.sourcelink.json
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\Олег\Desktop\PR8\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.sourcelink.json
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.g.cs
+C:\Users\Олег\Desktop\PR8\Новая папка\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Styles\Colors\DarkTheme.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Styles\Colors\DarkTheme.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_Content.g.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\Олег\Desktop\TRPO_8\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Colors\DarkTheme.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_Content.g.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll.config
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Themes\DarkColors.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Themes\DefaultColors.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\UI\Buttons.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\App.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll.config
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Colors\DarkTheme.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Themes\DarkColors.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Themes\DefaultColors.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\UI\Buttons.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_Content.g.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\App.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll
+C:\Users\Олег\Desktop\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\UI\CommonColors.baml
+C:\Users\st310-11\Documents\NewFolder\PR8_TRPO-main\TRPO_8\obj\Debug\net8.0-windows\Styles\UI\CommonColors.baml
+E:\PR9-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.exe
+E:\PR9-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll.config
+E:\PR9-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.deps.json
+E:\PR9-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.runtimeconfig.json
+E:\PR9-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.dll
+E:\PR9-main\TRPO_8\bin\Debug\net8.0-windows\TRPO_8.pdb
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Colors\DarkTheme.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Themes\DarkColors.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Styles\Themes\DefaultColors.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Styles\UI\Buttons.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Styles\UI\CommonColors.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\App.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_Content.g.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.cache
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8_MarkupCompile.lref
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\App.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\MainWindow.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\AddPatient.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\ChangePacient.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\MainPage.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\PriemPacienta.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\Pages\RegisterDoctor.baml
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.g.resources
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.GeneratedMSBuildEditorConfig.editorconfig
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfoInputs.cache
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.AssemblyInfo.cs
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.csproj.CoreCompileInputs.cache
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.dll
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\refint\TRPO_8.dll
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.pdb
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\TRPO_8.genruntimeconfig.cache
+E:\PR9-main\TRPO_8\obj\Debug\net8.0-windows\ref\TRPO_8.dll

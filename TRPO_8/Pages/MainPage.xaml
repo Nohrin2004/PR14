@@ -1,0 +1,126 @@
+﻿<Page x:Class="TRPO_8.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TRPO_8.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="800" d:DesignWidth="800"
+      Title="MainPage"
+      Background="{DynamicResource BorderBrush}">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="300"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Name="Info" Background="{DynamicResource BorderBrush}" BorderBrush="#CCCCCC" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+            <StackPanel>
+                <TextBlock Text="Текущий доктор" FontWeight="Bold"  HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Фамилия:" Width="80" Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding LastName}" TextWrapping="Wrap"/>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Имя:" Width="80" Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding Name}" TextWrapping="Wrap"/>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Отчество:" Width="80" Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding MiddleName}" TextWrapping="Wrap"/>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Специальность:"  Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding Specialisation}" TextWrapping="Wrap"/>
+                </DockPanel>
+            </StackPanel>
+        </Border>
+        <Border Name="qwe" Background="{DynamicResource BorderBrush}" BorderBrush="#CCCCCC" BorderThickness="1" Padding="10" Height="135" Width="200" Grid.ColumnSpan="3">
+            <StackPanel>
+                <DockPanel Margin="0,3">
+                    <Button Style="{StaticResource AddButtonStyle}" Click="Button_Click_1" Height="15"></Button>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <Button Style="{StaticResource StandardButtonStyle}" Click="Button_Click" Height="15">Изменить информацию</Button>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <Button Style="{StaticResource StandardButtonStyle}"  Click="Button_Click_2" Height="13">Начать прием</Button>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <Button Style="{StaticResource DeleteButtonStyle}"  Click="DeleteItem" Height="15"></Button>
+                </DockPanel>
+            </StackPanel>
+        </Border>
+        <Border Name="AllCount" Background="{DynamicResource BorderBrush}" BorderBrush="#CCCCCC" BorderThickness="1" Padding="10" Margin="0,5,0,5" Grid.Column="2">
+            <StackPanel>
+                <TextBlock Text="Информация о аккаунтах" FontWeight="Bold"  HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Доктора:" Width="80" Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding DoctorsCount}" TextWrapping="Wrap"/>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Пациенты:" Width="80" Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding PacientsCount}" TextWrapping="Wrap"/>
+                </DockPanel>
+                <DockPanel Margin="0,3">
+                    <TextBlock Text="Общее:" Width="80" Margin="0,0,5,0"/>
+                    <TextBlock Text="{Binding TotalCount}" TextWrapping="Wrap"/>
+                </DockPanel>
+            </StackPanel>
+        </Border>
+
+
+
+
+        <Border Name="ll" Grid.Row="1" Grid.ColumnSpan="3" Background="{DynamicResource BorderBrush}" BorderBrush="#CCCCCC" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+            <ListView Background="{DynamicResource BorderBrush}"
+            ItemsSource="{Binding Pacients}"
+                SelectedItem="{Binding SelectedPacient}">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Background="{DynamicResource BorderBrush}">
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="Идентификатор: "/>
+                                <TextBlock Name="IDPacient" Text="{Binding ID}"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Background="{DynamicResource BorderBrush}">
+                                <TextBlock Text="ФИО: "/>
+                                <TextBlock Name="NamePacient" Text="{Binding Name}"/>
+                                <TextBlock Name="LastNamePacient" Text="{Binding LastName}"/>
+                                <TextBlock Name="MiddleNamePacient" Text="{Binding MiddleName}"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" Background="{DynamicResource BorderBrush}">
+                                <TextBlock Text="Дата рождения: "/>
+                                <TextBlock Name="BirthdayPacient" Text="{Binding Birthday}"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </Border>
+
+
+
+        <!--<Border Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3" Background="#E8E8E8" BorderBrush="#CCCCCC" 
+         BorderThickness="1" Margin="0,0,0,0" VerticalAlignment="Bottom" Height="30">
+            <DockPanel Margin="0,5">
+                <TextBlock Text="Докторов в системе:" Margin="0,0,5,0"/>
+                <TextBlock Text="{Binding SystemInfo.DoctorCount}"/>
+                <TextBlock Text="Пациентов в системе:"/>
+                <TextBlock Text="{Binding SystemInfo.PatientCount}"/>
+            </DockPanel>
+
+        </Border>-->
+    </Grid>
+</Page>

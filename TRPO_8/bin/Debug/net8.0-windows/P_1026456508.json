@@ -1,0 +1,21 @@
+{
+  "ID": 1026456508,
+  "FullName": "",
+  "Name": "gg",
+  "LastName": "fdg",
+  "MiddleName": "sawe",
+  "Birthday": "0001-01-01T00:00:00",
+  "LastAppointment": "",
+  "LastDoctor": 0,
+  "Diagnosis": "eeqqw",
+  "Recomendations": "faa",
+  "PhoneNumber": "",
+  "AppointmentStories": [
+    {
+      "Date": "2025-10-28T13:27:27.0123587+05:00",
+      "DoctorId": 0,
+      "Diagnosis": "sdasadas",
+      "Recommendations": "dgfdggds"
+    }
+  ]
+}
